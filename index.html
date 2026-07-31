@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dreamy Taskboard — Minimal To-Do App</title>
+    <meta
+      name="description"
+      content="A calm, minimal to-do list layout inspired by a refined portfolio aesthetic." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="wordmark" href="#top">Dreamy Taskboard<span class="mark">.</span></a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#tasks">Tasks</a>
+          <a href="#focus">Focus</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="container">
+          <p class="eyebrow">Minimal planning board</p>
+          <h1 class="hero-name">Keep your day<span class="dot">.</span></h1>
+          <p class="hero-tagline">
+            A calm, focused space for your next steps.
+          </p>
+          <p class="hero-bio">
+            Capture ideas, sort priorities, and move through the day with a light touch.
+            This layout keeps everything clean and intentional.
+          </p>
+          <div class="hero-meta">
+            <span class="availability">
+              <span class="square" aria-hidden="true"></span>
+              Simple task flow
+            </span>
+            <a class="hero-link" href="#tasks">Open checklist</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="tasks">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">
+              <span class="index">01</span>Today's list
+            </h2>
+            <p class="section-count"><span id="task-count">03</span> Tasks</p>
+          </div>
+
+          <div class="board">
+            <form id="task-form" class="task-form">
+              <label class="sr-only" for="task-input">Add a task</label>
+              <input id="task-input" name="task" type="text" placeholder="Add a new task..." />
+              <button id="add-task-btn" type="submit">Add task</button>
+            </form>
+
+            <div id="task-list" class="task-list" aria-label="Todo list">
+              <article class="task-item completed">
+                <label class="task-check">
+                  <input type="checkbox" checked disabled />
+                  <span class="task-text">Review the design notes</span>
+                </label>
+                <span class="chip">Done</span>
+              </article>
+
+              <article class="task-item">
+                <label class="task-check">
+                  <input type="checkbox" />
+                  <span class="task-text">Prepare the meeting outline</span>
+                </label>
+                <span class="chip alt">Pending</span>
+              </article>
+
+              <article class="task-item">
+                <label class="task-check">
+                  <input type="checkbox" />
+                  <span class="task-text">Send the follow-up email</span>
+                </label>
+                <span class="chip alt">Pending</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="focus">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title"><span class="index">02</span>Focus</h2>
+          </div>
+
+          <div class="focus-grid">
+            <article class="focus-card">
+              <h3>Priority</h3>
+              <p>Keep only the essentials visible and avoid clutter.</p>
+            </article>
+            <article class="focus-card">
+              <h3>Momentum</h3>
+              <p>Small wins build a clearer path through the day.</p>
+            </article>
+            <article class="focus-card">
+              <h3>Calm</h3>
+              <p>A gentle interface helps you stay present and steady.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 Dreamy Taskboard</span>
+        <span>Built with HTML and CSS — JavaScript is left for later.</span>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
